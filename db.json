@@ -11,6 +11,12 @@
       "title": "Estudar Laravel",
       "description": "Para estudos de backend",
       "isCompleted": false
+    },
+    {
+      "id": "4133a0c9-f59c-46b4-8a2f-25be1b7aaf1d",
+      "title": "Estudar Python",
+      "description": "Para backend e Processamento de Linguagem Natural",
+      "isCompleted": false
     }
   ]
 }

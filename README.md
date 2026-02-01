@@ -15,10 +15,12 @@
 
 Este projeto foi desenvolvido para facilitar a organização do dia a dia com uma interface **Premium**, utilizando uma paleta de cores _Elegant Purple_. Ele evoluiu de um simples estado local para uma integração completa com uma API simulada, garantindo persistência e robustez.
 
-<div style="background-color: #fdf4ff; padding: 20px; border-radius: 10px; border-left: 5px solid #7B2CBF; color: #3C096C;">
-  <h3 style="color: #3C096C; margin-top: 0;">💎 Design System</h3>
-  <p style="color: #3C096C; margin-bottom: 0;">O foco visual está em tons de roxo vibrante e lilás, utilizando sombras suaves e transições fluidas para proporcionar uma experiência de usuário (UX) relaxante e intuitiva.</p>
+<div align="center">
+  <img src="docs/assets/design-system.png" width="100%" alt="Design System Specifications" />
 </div>
+
+> [!TIP]
+> **Identidade Visual**: O projeto utiliza a fonte **Inter** e uma paleta **Elegant Purple** para criar uma experiência moderna, limpa e intuitiva. Cada componente foi desenhado para manter a consistência e o foco do usuário.
 
 ---
 
