@@ -1,0 +1,16 @@
+{
+  "tasks": [
+    {
+      "id": "e5e2379b-3ed7-402e-921c-ffda44375bbf",
+      "title": "Estudar React",
+      "description": "Aprender pra entender como funciona o frontend",
+      "isCompleted": false
+    },
+    {
+      "id": "3b673d35-1af7-427b-a919-411cf2a002f3",
+      "title": "Estudar Laravel",
+      "description": "Para estudos de backend",
+      "isCompleted": false
+    }
+  ]
+}
